@@ -2,9 +2,13 @@
 
 Nesta iteração foram selecionadas as primeiras histórias de desenvolvimento, de acordo com os requisitos elicitados.
 
-O milestone com está iteração pode ser acessado através do link: https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/milestone/1.
-
+Histórias selecionadas:
+- https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/1
+- https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/7
+- https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/5
+- https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/6
+- https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/9
 
 ## Revisão
 
-Fazer no final da iteração.
+A única história finalizada completamente foi a [#9](https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/9). As demais continuaram para a próxima iteração com algumas novas.
