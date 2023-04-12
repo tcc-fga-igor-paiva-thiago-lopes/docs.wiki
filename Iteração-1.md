@@ -11,4 +11,4 @@ Histórias selecionadas:
 
 ## Revisão
 
-A única história finalizada completamente foi a [#9](https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/9). As demais continuaram para a próxima iteração com algumas novas.
+A única história finalizada completamente foi a [#9](https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/9). As demais continuaram para a próxima iteração, exceto a [#6](https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/6).
