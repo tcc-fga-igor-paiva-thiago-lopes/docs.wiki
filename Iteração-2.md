@@ -8,6 +8,10 @@ Histórias selecionadas:
 - https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/5
 - https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/10
 
+As seguintes histórias foram adicionadas na sprint posteriormente:
+- https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/13
+- https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/14
+
 ## Revisão
 
 
