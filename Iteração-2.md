@@ -14,5 +14,4 @@ As seguintes histórias foram adicionadas na sprint posteriormente:
 
 ## Revisão
 
-
-Apenas as histórias [#5](https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/5) e [#7](https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/7) não foram finalizadas na iteração.
+Apenas as histórias [#1](https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/1), [#5](https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/5) e [#7](https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/7) não foram finalizadas na iteração.
