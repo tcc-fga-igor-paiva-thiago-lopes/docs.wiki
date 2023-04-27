@@ -9,3 +9,5 @@ Histórias selecionadas:
 - https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/3
 
 ## Revisão
+
+A história [#3](https://github.com/tcc-fga-igor-paiva-thiago-lopes/docs/issues/3) foi única não completada que seguiu que para a próxima iteração.
